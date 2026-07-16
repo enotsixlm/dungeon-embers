@@ -1,0 +1,10 @@
+{
+  "name": "dungeon-embers",
+  "version": "1.0.0",
+  "description": "地牢余烬 —— 3D 地牢肉鸽网页游戏，Three.js，零外部资产",
+  "type": "module",
+  "scripts": {
+    "test": "node test/gen.test.js",
+    "start": "python3 -m http.server 8321"
+  }
+}
